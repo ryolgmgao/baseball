@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101b2d">
+<title>野球人生スロット+</title>
+<style>
+:root{--bg:#0b1424;--panel:#14233a;--panel2:#1a2d49;--line:#2c4568;--text:#f4f7fc;--muted:#a9bad1;--gold:#ffd36a;--green:#5be0a0;--blue:#68baff;--red:#ff7d86}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#1c3556 0,#0b1424 55%);color:var(--text);font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN",Meiryo,sans-serif;min-height:100vh}
+button,input{font:inherit}button{border:0;border-radius:13px;padding:13px 16px;background:#284568;color:white;font-weight:800;cursor:pointer;box-shadow:0 3px 0 #152b45;transition:transform .08s,filter .15s}button:active{transform:translateY(2px);box-shadow:0 1px 0 #152b45}button:disabled{opacity:.45;cursor:not-allowed}.primary{background:linear-gradient(135deg,#f8c85e,#e98c39);color:#202235;box-shadow:0 3px 0 #9b5d2b}.green{background:linear-gradient(135deg,#3ed59a,#1d9c78)}.ghost{background:#1b304d;border:1px solid var(--line);box-shadow:none}.wrap{max-width:720px;margin:auto;padding:18px 14px 42px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.brand{font-weight:900;letter-spacing:.04em}.brand span{color:var(--gold)}.pill{font-size:12px;color:#d8e5f5;background:#203754;border:1px solid #345276;border-radius:99px;padding:6px 10px}
+.panel{background:linear-gradient(160deg,rgba(25,43,68,.98),rgba(16,30,50,.98));border:1px solid var(--line);border-radius:20px;padding:18px;margin:12px 0;box-shadow:0 12px 32px #0003}.hero{text-align:center;padding:24px 18px}.hero h1{font-size:clamp(27px,7vw,40px);margin:4px 0 8px}.hero p,.muted{color:var(--muted)}.tag{display:inline-block;color:#1b2434;background:var(--gold);font-weight:900;border-radius:99px;padding:5px 11px;font-size:12px}.field{display:grid;gap:7px;margin:14px 0;text-align:left}.field label{font-size:13px;color:var(--muted);font-weight:700}input{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--line);background:#0e1a2c;color:white;outline:none}input:focus{border-color:var(--blue)}.choice{display:grid;grid-template-columns:1fr 1fr;gap:10px}.choice button{padding:17px 10px}.choice button.selected{outline:2px solid var(--gold);background:#365476}.small{font-size:12px;color:var(--muted);line-height:1.6}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stat{background:#0e1a2c;border:1px solid #263d5c;border-radius:13px;padding:11px;text-align:center}.stat b{display:block;font-size:23px;color:var(--gold)}.stat span{font-size:11px;color:var(--muted)}.stage{font-size:13px;color:var(--gold);font-weight:900;letter-spacing:.08em}.player{display:flex;align-items:center;justify-content:space-between;gap:12px}.player h2{margin:5px 0;font-size:22px}.avatar{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(135deg,#31577d,#1d314d);font-size:30px}.meter{height:9px;background:#0b1728;border-radius:20px;overflow:hidden;margin:8px 0}.meter i{display:block;height:100%;background:linear-gradient(90deg,#54c7ff,#5be0a0);width:0%;transition:width .35s}.slotbox{background:#0a1423;border:1px solid #3a5373;border-radius:18px;padding:15px;text-align:center}.reels{display:flex;justify-content:center;gap:9px;margin:12px 0}.reel{width:29%;max-width:110px;height:88px;border-radius:13px;background:linear-gradient(180deg,#f8f9ff,#b8c8dc);color:#17243a;display:grid;place-items:center;font-size:30px;font-weight:1000;border:3px solid #fff;box-shadow:inset 0 0 12px #61748d}.reel.win{background:linear-gradient(180deg,#fff2b9,#f3ae38);border-color:#ffe18b}.reel.rainbow{background:linear-gradient(135deg,#ff8c8c,#ffd36a,#6ce2ad,#72bfff,#c59aff);border-color:white}.actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px}.wide{grid-column:1/-1}.event{border-left:4px solid var(--gold);background:#1d3452;padding:12px 14px;border-radius:8px;margin:12px 0;line-height:1.55}.event strong{color:var(--gold)}.hidden{display:none!important}.list{padding-left:20px;color:var(--muted);line-height:1.8}.result{text-align:center}.result .rank{font-size:34px;font-weight:1000;color:var(--gold);margin:8px}.resultcard{border:2px solid #d5b65e;background:linear-gradient(145deg,#243b59,#111e31);border-radius:18px;padding:18px;margin:15px 0}.resultcard h2{margin:5px}.footer{text-align:center;color:#7f93ad;font-size:11px;padding:20px}.toast{min-height:24px;text-align:center;color:var(--gold);font-weight:800;margin-top:8px}
+@media(min-width:600px){.wrap{padding-top:28px}.panel{padding:22px}.stats{gap:12px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+ <div class="top"><div class="brand">⚾ 野球人生<span>スロット＋</span></div><div class="pill" id="lifeCount">人生 1回目</div></div>
+ <section id="start" class="panel hero">
+  <div class="tag">YOUR BASEBALL STORY</div><h1>野球人生スロット＋</h1>
+  <p>毎年の挑戦が、未来を変える。</p>
+  <div class="field"><label for="playerName">選手名（空欄なら自動で決定）</label><input id="playerName" maxlength="10" placeholder="例：山田 太郎"></div>
+  <div class="field"><label>プレースタイル</label><div class="choice"><button id="batter" class="selected" onclick="setRole('野手')">🏏 野手</button><button id="pitcher" onclick="setRole('投手')">⚾ 投手</button></div></div>
+  <div class="field"><label>最初の才能</label><div class="choice"><button id="normal" class="selected" onclick="setTalent('標準')">標準タイプ<br><span class="small">バランス型</span></button><button id="gifted" onclick="setTalent('天才肌')">天才肌<br><span class="small">成長に期待</span></button></div></div>
+  <button class="primary wide" onclick="startGame()">野球人生を始める！</button>
+  <p class="small">※オリジナルの野球育成ゲームです。ゲーム内のスロット演出に金銭の賭けはありません。</p>
+ </section>
+ <main id="game" class="hidden">
+  <section class="panel">
+   <div class="player"><div><div class="stage" id="stage">小学1年</div><h2 id="playerTitle">選手名</h2><div class="muted" id="position">野手</div></div><div class="avatar" id="avatar">⚾</div></div>
+   <div class="stats">
+    <div class="stat"><b id="overall">10</b><span>総合能力</span></div>
+    <div class="stat"><b id="potential">3</b><span>才能</span></div>
+    <div class="stat"><b id="rank">41,000</b><span>同学年順位</span></div>
+   </div>
+   <div class="meter"><i id="meter"></i></div>
+   <div class="small" id="meterLabel">成長度</div>
+  </section>
+  <section class="panel" id="slotPanel">
+   <div class="stage">YEARLY CHALLENGE</div><h2 id="yearTitle">小学1年の成長</h2>
+   <p class="muted" id="slotDescription">スロットを回して、今年の成長を決めよう。</p>
+   <div class="slotbox"><div class="reels"><div class="reel" id="r1">⚾</div><div class="reel" id="r2">⭐</div><div class="reel" id="r3">⚾</div></div><div id="slotMessage" class="small">タップして1年を回そう！</div></div>
+   <div class="toast" id="toast"></div>
+   <div class="actions"><button class="primary wide" id="spin" onclick="spinYear()">🎰 1年を回す</button><button class="ghost" onclick="toggleSound()" id="soundBtn">🔊 音 ON</button><button class="ghost" onclick="showRules()">遊び方</button></div>
+  </section>
+  <section class="panel hidden" id="decisionPanel"><div class="stage">CAREER CHOICE</div><h2 id="decisionTitle">進路を選ぼう</h2><p class="muted" id="decisionText"></p><div class="choice" id="decisionChoices"></div></section>
+  <section class="panel hidden" id="finishPanel"></section>
+ </main>
+ <div class="footer">野球人生スロット＋ · 進路と成長で未来が変わる</div>
+</div>
+<script>
+let role='野手',talent='標準',name='',age=1,overall=10,potential=3,life=1,sound=true,spinning=false,phase='school',school='',club='',history=[],bonus=0,proChance=0;
+const $=id=>document.getElementById(id);
+const names=['山田 太郎','佐藤 翔','鈴木 大地','高橋 陸','田中 悠真','伊藤 蓮','渡辺 颯','中村 海斗','小林 蒼','加藤 陽向'];
+function setRole(v){role=v;$('batter').classList.toggle('selected',v==='野手');$('pitcher').classList.toggle('selected',v==='投手')}
+function setTalent(v){talent=v;$('normal').classList.toggle('selected',v==='標準');$('gifted').classList.toggle('selected',v==='天才肌')}
+function tone(freq=440,duration=.12,type='sine',volume=.045){if(!sound)return;try{let c=window.ac||(window.ac=new(window.AudioContext||window.webkitAudioContext)());let o=c.createOscillator(),g=c.createGain();o.type=type;o.frequency.value=freq;g.gain.setValueAtTime(volume,c.currentTime);g.gain.exponentialRampToValueAtTime(.001,c.currentTime+duration);o.connect(g);g.connect(c.destination);o.start();o.stop(c.currentTime+duration)}catch(e){}}
+function fanfare(){[523,659,784,1046].forEach((f,i)=>setTimeout(()=>tone(f,.22,'triangle'),i*100))}
+function toggleSound(){sound=!sound;$('soundBtn').textContent=sound?'🔊 音 ON':'🔇 音 OFF';if(sound)tone(660)}
+function startGame(){name=$('playerName').value.trim()||names[Math.floor(Math.random()*names.length)];age=1;overall=talent==='天才肌'?16:10;potential=talent==='天才肌'?5:3;lifeCount();history=[];bonus=0;school='';club='';phase='school';$('start').classList.add('hidden');$('game').classList.remove('hidden');$('finishPanel').classList.add('hidden');$('decisionPanel').classList.add('hidden');$('slotPanel').classList.remove('hidden');$('playerTitle').textContent=name;$('position').textContent=role;$('avatar').textContent=role==='野手'?'🏏':'⚾';$('spin').disabled=false;render()}
+function lifeCount(){$('lifeCount').textContent='人生 '+life+'回目'}
+function stageName(){if(age<=6)return '小学'+age+'年';if(age<=9)return '中学'+(age-6)+'年';if(age<=12)return '高校'+(age-9)+'年';return '大学・社会人'}
+function render(){$('stage').textContent=stageName();$('yearTitle').textContent=stageName()+'の成長';$('playerTitle').textContent=name;$('position').textContent=role+(school?' / '+school:'');$('overall').textContent=overall;$('potential').textContent=potential;$('rank').textContent=rankText();$('meter').style.width=Math.min(100,overall/1.8)+'%';$('meterLabel').textContent='能力成長度 '+overall+' / 180';$('slotDescription').textContent=age<=6?'少年野球で基礎を身につけよう。':age<=9?'中学野球で実力を伸ばそう。':age<=12?'高校野球。大きな成長のチャンス！':'次のステージへ向けて最後のアピール！';$('slotMessage').textContent='タップして1年を回そう！';$('toast').textContent='';$('spin').disabled=false}
+function rankText(){let n=Math.max(1,Math.round(41000*Math.exp(-overall/43)));return n.toLocaleString()+'位'}
+function weighted(){let r=Math.random();if(r<.025)return {label:'虹',gain:19,cls:'rainbow',msg:'🌈 奇跡の大成長！才能が一気に開花！'};if(r<.11)return {label:'金',gain:13,cls:'win',msg:'✨ 金スロット！大きく成長！'};if(r<.31)return {label:'赤',gain:9,cls:'win',msg:'🔥 赤スロット！好調な1年！'};if(r<.64)return {label:'緑',gain:6,cls:'',msg:'🍀 緑スロット！着実に成長！'};return {label:'青',gain:3,cls:'',msg:'💧 青スロット。基礎を積み上げた！'}}
+function spinYear(){if(spinning)return;spinning=true;$('spin').disabled=true;tone(220,.12,'square');let count=0;let timer=setInterval(()=>{['r1','r2','r3'].forEach(id=>{$(id).textContent=['⚾','⭐','🔥','💎','🏆'][Math.floor(Math.random()*5)];$(id).className='reel'});count++;if(count>9){clearInterval(timer);const out=weighted();let boost=talent==='天才肌'?1.25:1;let ageBoost=age>=10?1.15:1;let gain=Math.round(out.gain*boost*ageBoost)+(bonus?bonus:0);bonus=0;overall=Math.min(180,overall+gain);potential=Math.min(10,potential+(out.label==='虹'?2:out.label==='金'?1:0));['r1','r2','r3'].forEach((id,i)=>{$(id).textContent=i===1?out.label:out.label==='虹'?'🌈':out.label==='金'?'⭐':'⚾';$(id).className='reel '+out.cls});$('slotMessage').textContent=out.msg+'（能力 +'+gain+'）';$('toast').textContent='今年の成長：+'+gain;tone(out.label==='虹'?880:out.label==='金'?740:out.label==='赤'?580:420,.25,'triangle');if(out.label==='虹'||out.label==='金')fanfare();history.push({year:stageName(),gain,label:out.label});setTimeout(()=>{spinning=false;advance()},900)}},85)}
+function advance(){if(age===6){showDecision('中学進学','中学ではどの環境で成長する？',[['強豪中学','練習量が多く、成長ボーナスを得やすい'],['地元の中学','自分のペースで力を伸ばせる']]);return}if(age===9){showDecision('高校進学','高校からのスカウトが届いた！',[['強豪私立','成長のチャンス大。競争も激しい'],['地元の公立','試合に出て経験を積みやすい']]);return}if(age===12){showDecision('卒業後の進路','次のステージを選ぼう。',[['大学野球','経験を積み、能力を伸ばす'],['社会人野球','実戦経験で評価を高める']]);return}if(age>=13){finish();return}age++;render()}
+function showDecision(title,desc,opts){$('slotPanel').classList.add('hidden');$('decisionPanel').classList.remove('hidden');$('decisionTitle').textContent=title;$('decisionText').textContent=desc;let box=$('decisionChoices');box.innerHTML='';opts.forEach(([label,sub])=>{let b=document.createElement('button');b.innerHTML='<strong>'+label+'</strong><br><span class="small">'+sub+'</span>';b.onclick=()=>choosePath(label);box.appendChild(b)})}
+function choosePath(v){school=v;let gain=v.includes('強豪')?7:v.includes('大学')?8:v.includes('社会人')?7:4;overall+=gain;bonus=v.includes('強豪')?2:1;$('decisionPanel').classList.add('hidden');$('slotPanel').classList.remove('hidden');if(age===6)age=7;else if(age===9)age=10;else if(age===12){finish();return}render();$('toast').textContent=v+'を選択！能力 +'+gain}
+function finish(){phase='done';$('slotPanel').classList.add('hidden');$('decisionPanel').classList.add('hidden');let chance= Math.min(.78, .012 + overall/240 + potential*.012 + (school.includes('強豪')?.035:0));chance=Math.max(.10,chance);proChance=chance;let pro=Math.random()<chance;let level=pro?(overall>125?'ドラフト上位指名':overall>95?'ドラフト指名':'育成契約'):(overall>80?'独立リーグ・社会人で活躍':'次の夢へ挑戦');let headline=pro?'プロ入り決定！':'野球人生の結果';let detail=pro?(level==='ドラフト上位指名'?'高い評価を受け、上位で指名された！':level==='ドラフト指名'?'努力が実り、ドラフト指名を勝ち取った！':'育成選手としてプロの世界へ！'):(level==='独立リーグ・社会人で活躍'?'プロには届かなかったが、野球を続ける道をつかんだ。':'ここで野球人生はいったん一区切り。挑戦した経験は財産だ。');$('finishPanel').classList.remove('hidden');$('finishPanel').innerHTML=`<div class="result"><div class="tag">CAREER RESULT</div><h2>${headline}</h2><div class="resultcard"><div style="font-size:42px">${pro?'🏆':'⚾'}</div><h2>${name} ${role}</h2><div class="rank">${level}</div><p>${detail}</p><div class="stats"><div class="stat"><b>${overall}</b><span>総合能力</span></div><div class="stat"><b>${potential}</b><span>才能</span></div><div class="stat"><b>${Math.round(chance*100)}%</b><span>今回のプロ入り目安</span></div></div></div><p class="muted">${pro?'おめでとう！積み重ねが最高の結果につながった。':'結果は一つでも、歩んだ野球人生は消えない。'}</p><button class="primary wide" onclick="newLife()">もう一度プレイ</button><button class="ghost wide" onclick="showHistory()">成長記録を見る</button></div>`;if(pro)fanfare();else tone(300,.35,'sine')}
+function newLife(){life++;$('game').classList.add('hidden');$('start').classList.remove('hidden');lifeCount()}
+function showHistory(){let s=history.map(h=>h.year+'：+'+h.gain+'（'+h.label+'）').join('\\n');alert('【'+name+'の成長記録】\\n'+s)}
+function showRules(){alert('【遊び方】\\n1.「1年を回す」で毎年の成長を決めます。\\n2. 小学・中学・高校の節目で進路を選びます。\\n3. 能力や才能、選んだ環境によって最終結果が変わります。\\n\\nプロ入りしやすさは元のゲームより大きく上げた調整です。スロットの色は青→緑→赤→金→虹の順に成長量が大きくなります。')}
+</script>
+</body></html>
